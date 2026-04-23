@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الوجبات - Organic Taste</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="myFunctions.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Organic Taste</span>
+            </div>
+            <ul>
+                <li><a href="home.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="AboutUs.html"><i class="fas fa-utensils"></i> من نحن</a></li>
+                <li><a href="Meals.html" class="active"><i class="fas fa-hamburger"></i> الوجبات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="meals-container">
+        <div class="meals-header">
+            <h1><i class="fas fa-utensil-spoon"></i> قائمة الوجبات</h1>
+            <p>اختر وجبتك المفضلة واستمتع بأفضل النكهات العضوية</p>
+        </div>
+
+        <div class="meals-grid">
+            <!-- وجبة 1 -->
+            <div class="meal-card">
+                <div class="meal-badge">SF-001</div>
+                <div class="meal-icon"><i class="fas fa-fish"></i></div>
+                <h3>وجبة سمك بوري مشوي</h3>
+                <p class="meal-desc">لشخصين - سمك طازج مشوي على الفحم</p>
+                <p class="meal-price">110,000 <span>ل.س</span></p>
+                <div class="meal-footer">
+                    <label class="checkbox-container">
+                        <input type="checkbox" class="meal-select" data-code="SF-001" data-price="110000">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-text">اختيار</span>
+                    </label>
+                    <button class="details-btn" data-id="1"><i class="fas fa-info-circle"></i> التفاصيل</button>
+                </div>
+                <div class="meal-details-panel" id="details-1" style="display:none;">
+                    <div class="details-inner">
+                        <p><strong><i class="fas fa-globe-asia"></i> المطبخ:</strong> المصري</p>
+                        <p><strong><i class="fas fa-tag"></i> التصنيف:</strong> مأكولات بحرية</p>
+                        <p><strong><i class="fas fa-list-ul"></i> المكونات:</strong></p>
+                        <ul>
+                            <li>سمكات بوري أحمر، مغسول ومنظف</li>
+                            <li>بضعة أوراق من الأوريجان الطازج</li>
+                            <li>ملعقة صغيرة من ملح الطعام</li>
+                            <li>ملعقة صغيرة من الفلفل الأسود</li>
+                            <li>ملعقة كبيرة من زيت الزيتون</li>
+                            <li>فص ثوم مقشرة ومقطعة</li>
+                            <li>نصف ليمونة معصورة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- وجبة 2 -->
+            <div class="meal-card">
+                <div class="meal-badge">SF-002</div>
+                <div class="meal-icon"><i class="fas fa-drumstick-bite"></i></div>
+                <h3>وجبة كبسة دجاج</h3>
+                <p class="meal-desc">دجاج على الفحم مع أرز بسمتي عطري</p>
+                <p class="meal-price">95,000 <span>ل.س</span></p>
+                <div class="meal-footer">
+                    <label class="checkbox-container">
+                        <input type="checkbox" class="meal-select" data-code="SF-002" data-price="95000">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-text">اختيار</span>
+                    </label>
+                    <button class="details-btn" data-id="2"><i class="fas fa-info-circle"></i> التفاصيل</button>
+                </div>
+                <div class="meal-details-panel" id="details-2" style="display:none;">
+                    <div class="details-inner">
+                        <p><strong><i class="fas fa-globe-asia"></i> المطبخ:</strong> السعودي</p>
+                        <p><strong><i class="fas fa-tag"></i> التصنيف:</strong> أرز ودجاج</p>
+                        <p><strong><i class="fas fa-list-ul"></i> المكونات:</strong> دجاج، أرز بسمتي، لوز، زبيب، بهارات كبسة</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- وجبة 3 -->
+            <div class="meal-card">
+                <div class="meal-badge">SF-003</div>
+                <div class="meal-icon"><i class="fas fa-hamburger"></i></div>
+                <h3>وجبة شاورما دجاج</h3>
+                <p class="meal-desc">شاورما دجاج مع صلصة خاصة وخبز عربي</p>
+                <p class="meal-price">75,000 <span>ل.س</span></p>
+                <div class="meal-footer">
+                    <label class="checkbox-container">
+                        <input type="checkbox" class="meal-select" data-code="SF-003" data-price="75000">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-text">اختيار</span>
+                    </label>
+                    <button class="details-btn" data-id="3"><i class="fas fa-info-circle"></i> التفاصيل</button>
+                </div>
+                <div class="meal-details-panel" id="details-3" style="display:none;">
+                    <div class="details-inner">
+                        <p><strong><i class="fas fa-globe-asia"></i> المطبخ:</strong> السوري</p>
+                        <p><strong><i class="fas fa-tag"></i> التصنيف:</strong> شاورما</p>
+                        <p><strong><i class="fas fa-list-ul"></i> المكونات:</strong> دجاج متبل، خبز عربي، ثومية، مخلل، بطاطا مقلية</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- وجبة 4 -->
+            <div class="meal-card">
+                <div class="meal-badge">SF-004</div>
+                <div class="meal-icon"><i class="fas fa-water"></i></div>
+                <h3>وجبة مشاوي بحرية</h3>
+                <p class="meal-desc">تشكيلة بحرية مشكلة طازجة</p>
+                <p class="meal-price">130,000 <span>ل.س</span></p>
+                <div class="meal-footer">
+                    <label class="checkbox-container">
+                        <input type="checkbox" class="meal-select" data-code="SF-004" data-price="130000">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-text">اختيار</span>
+                    </label>
+                    <button class="details-btn" data-id="4"><i class="fas fa-info-circle"></i> التفاصيل</button>
+                </div>
+                <div class="meal-details-panel" id="details-4" style="display:none;">
+                    <div class="details-inner">
+                        <p><strong><i class="fas fa-globe-asia"></i> المطبخ:</strong> المتوسطي</p>
+                        <p><strong><i class="fas fa-tag"></i> التصنيف:</strong> مأكولات بحرية فاخرة</p>
+                        <p><strong><i class="fas fa-list-ul"></i> المكونات:</strong> جمبري، كالماري، سمك فيليه، صوص الليمون والثوم</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- وجبة 5 -->
+            <div class="meal-card">
+                <div class="meal-badge">SF-005</div>
+                <div class="meal-icon"><i class="fas fa-pepper-hot"></i></div>
+                <h3>وجبة فاهيتا دجاج</h3>
+                <p class="meal-desc">فاهيتا دجاج حارة مع خبز التورتيلا</p>
+                <p class="meal-price">55,000 <span>ل.س</span></p>
+                <div class="meal-footer">
+                    <label class="checkbox-container">
+                        <input type="checkbox" class="meal-select" data-code="SF-005" data-price="55000">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-text">اختيار</span>
+                    </label>
+                    <button class="details-btn" data-id="5"><i class="fas fa-info-circle"></i> التفاصيل</button>
+                </div>
+                <div class="meal-details-panel" id="details-5" style="display:none;">
+                    <div class="details-inner">
+                        <p><strong><i class="fas fa-globe-asia"></i> المطبخ:</strong> المكسيكي</p>
+                        <p><strong><i class="fas fa-tag"></i> التصنيف:</strong> فاهيتا</p>
+                        <p><strong><i class="fas fa-list-ul"></i> المكونات:</strong> دجاج، فليفلة، بصل، توابل مكسيكية، خبز التورتيلا</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="proceed-wrapper">
+            <button id="proceedBtn" class="proceed-btn"><i class="fas fa-shopping-cart"></i> متابعة الطلب</button>
+        </div>
+
+        <div id="orderForm" class="order-form" style="display:none;">
+            <h2><i class="fas fa-file-alt"></i> نموذج الطلب</h2>
+            <form id="customerForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> الاسم الكامل</label>
+                        <input type="text" id="fullName" placeholder="أدخل اسمك (بالإنجليزية فقط)">
+                        <small>مثال: John Smith</small>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-building-columns"></i> رقم الحساب المصرفي</label>
+                        <input type="text" id="bankAccount" maxlength="6" placeholder="أدخل 6 خانات">
+                        <small>مثال: 055555</small>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar-alt"></i> تاريخ الطلب</label>
+                        <input type="text" id="orderDate" placeholder="dd-mm-yyyy">
+                        <small>مثال: 23-04-2025</small>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-mobile-alt"></i> رقم الموبايل</label>
+                        <input type="text" id="mobile" placeholder="أدخل رقم الموبايل">
+                        <small>MTN أو Syriatel فقط</small>
+                    </div>
+                </div>
+                <button type="button" id="submitOrder" class="submit-btn"><i class="fas fa-check-circle"></i> إرسال الطلب</button>
+            </form>
+        </div>
+
+        <div id="resultMessage"></div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p><i class="far fa-copyright"></i> 2025 Organic Taste - حيث الصحة تلتقي بالطعم</p>
+        </div>
+    </footer>
+</body>
+</html>
